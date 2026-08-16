@@ -1,0 +1,301 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #262525; 
+    color: #ffffff;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.navbar {
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 110px; 
+    z-index: 1000; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 80px; 
+    background-color: transparent; 
+    transition: all 0.4s ease; 
+}
+
+.navbar.scrolled {
+    background-color: rgba(15, 15, 15, 0.75);
+    backdrop-filter: blur(10px);
+    height: 85px; 
+    padding: 0 80px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    height: 50px; 
+}
+
+.logo-image {
+    height: 150px; 
+    width: auto; 
+    object-fit: contain;
+    
+    mix-blend-mode: screen; 
+    filter: brightness(1.4) contrast(1.1); 
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover, .nav-links a.active-nav {
+    color: #ffffff;
+}
+
+.nav-links .btn-contact {
+    display: inline-block;
+    border: 1px solid #ffffff;
+    padding: 10px 22px;
+    border-radius: 4px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    will-change: transform;
+}
+
+.nav-links .btn-contact:hover {
+    background-color: #ffffff;
+    color: #0f0f0f;
+}
+
+.portfolio-section {
+    padding: 160px 80px 140px 80px;
+    background-color: #262525; 
+    min-height: 100vh;
+}
+
+.portfolio-header {
+    max-width: 1200px;
+    margin-bottom: 60px;
+}
+
+.portfolio-tagline {
+    color: #4ade80; 
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.portfolio-section .portfolio-title {
+    font-size: 76px;
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    margin-bottom: 40px;
+    color: #ffffff;
+}
+
+.portfolio-filters {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background: none;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #888888;
+    padding: 10px 24px;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover, .filter-btn.active {
+    border-color: #ffffff;
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 30px;
+    max-width: 1200px;
+}
+
+.portfolio-item {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-decoration: none; 
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.portfolio-img-wrapper {
+    width: 100%;
+    height: 400px;
+    position: relative;
+    border-radius: 6px;
+    overflow: hidden; 
+    background-color: #1a1a1a;
+}
+
+.portfolio-img-wrapper img, 
+.portfolio-placeholder-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    object-position: center;
+    display: block;
+    transition: transform 0.4s ease; 
+}
+
+.portfolio-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(15, 15, 15, 0.4);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: 2;
+}
+
+.view-project {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #ffffff;
+    padding-bottom: 4px;
+    transform: translateY(20px);
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.portfolio-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.project-category {
+    font-size: 12px;
+    color: #777777;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.portfolio-info h3 {
+    font-size: 22px;
+    font-weight: 500;
+    color: #ffffff;
+    transition: color 0.3s ease;
+}
+
+.portfolio-item:hover .portfolio-img-wrapper img,
+.portfolio-item:hover .portfolio-placeholder-img {
+    transform: scale(1.04); 
+}
+
+.portfolio-item:hover .portfolio-overlay {
+    opacity: 1;
+}
+
+.portfolio-item:hover .portfolio-overlay .view-project {
+    transform: translateY(0);
+}
+
+.portfolio-item:hover .portfolio-info h3 {
+    color: #4ade80;
+}
+
+.portfolio-item.fade-out {
+    opacity: 0;
+    transform: scale(0.95);
+    pointer-events: none;
+}
+
+.split-word-wrapper {
+    overflow: hidden;
+    display: inline-block;
+    vertical-align: bottom;
+}
+
+.split-word-hidden {
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(100%);
+    transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.8s linear;
+    will-change: transform, opacity;
+}
+
+.split-word-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 992px) {
+    .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .portfolio-section .portfolio-title {
+        font-size: 55px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 20px 30px;
+    }
+    .navbar.scrolled {
+        padding: 15px 30px; 
+    }
+    .nav-links {
+        display: none; 
+    }
+    .portfolio-section {
+        padding: 120px 30px 60px 30px;
+    }
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+    .portfolio-img-wrapper {
+        height: 300px;
+    }
+}

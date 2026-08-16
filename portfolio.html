@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAFNSA TECH - Portofolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="portfolio.css">
+    <script src="portfolio.js" defer></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo-container">
+            <img src="logoasli.png" alt="BAFNSA TECH LOGO" class="logo-image">
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">BERANDA</a>
+            <a href="keahlian.html">KEAHLIAN</a>
+            <a href="portfolio.html" class="active-nav">PORTOFOLIO</a>
+            <a href="timkami.html">TIM KAMI</a>
+            <a href="karir.html">KARIR</a>
+            <a href="hubungi.html" class="btn-contact">HUBUNGI KAMI</a>
+        </nav>
+    </header>
+    <section class="portfolio-section">
+        <div class="portfolio-header">
+            <p class="portfolio-tagline">KARYA KAMI</p>
+            <h1 class="portfolio-title">Proyek Pilihan</h1>
+            
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">SEMUA</button>
+                <button class="filter-btn" data-filter="web">WEB DEVELOPMENT</button>
+                <button class="filter-btn" data-filter="uiux">UI/UX DESIGN</button>
+                <button class="filter-btn" data-filter="mobile">MOBILE APPS</button>
+            </div>
+        </div>
+
+        <div class="portfolio-grid">
+            
+            <a href="proyekweb.html" class="portfolio-item" data-category="web">
+                <div class="portfolio-img-wrapper">
+                    <img src="ecommerce.jpg" alt="E-Commerce Platform Next-Gen" class="portfolio-img"> 
+                    <div class="portfolio-overlay">
+                        <span class="view-project">LIHAT PROYEK →</span>
+                    </div>
+                </div>
+                <div class="portfolio-info">
+                    <span class="project-category">Web Development</span>
+                    <h3>E-Commerce Platform Next-Gen</h3>
+                </div>
+            </a>
+
+            <a href="proyekuiux.html" class="portfolio-item" data-category="uiux">
+                <div class="portfolio-img-wrapper">
+                    <img src="fintech.jpg" alt="Fintech Mobile Dashboard" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <span class="view-project">LIHAT PROYEK →</span>
+                    </div>
+                </div>
+                <div class="portfolio-info">
+                    <span class="project-category">UI/UX Design</span>
+                    <h3>Fintech Mobile Dashboard</h3>
+                </div>
+            </a>
+
+            <a href="proyekmobile.html" class="portfolio-item" data-category="mobile">
+                <div class="portfolio-img-wrapper">
+                    <img src="logistic1.jpg" alt="Logistics & Tracking App" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <span class="view-project">LIHAT PROYEK →</span>
+                    </div>
+                </div>
+                <div class="portfolio-info">
+                    <span class="project-category">Mobile Apps</span>
+                    <h3>Logistics & Tracking App</h3>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+</body>
+</html>
